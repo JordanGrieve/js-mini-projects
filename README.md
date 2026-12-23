@@ -33,10 +33,10 @@ node todo.js add "Buy milk"
 node todo.js list
 ```
 
-The web server runs at http://localhost:3001:
+The web server runs at http://localhost:3001. From `06_todo`:
 
 ```bash
-cd 07_server
+cd ../07_server
 node server.js
 ```
 
